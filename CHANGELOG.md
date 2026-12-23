@@ -4,10 +4,15 @@ All notable changes to the "alloglot" extension will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 This project adhere's to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [4.0.4]
+## [Unreleased]
 - Add cleanup on extension restart fixing hanging process issues
 - Remove "Suggest Imports" from the editor context menu
 - API search now supports multiple per-language targets and `${haskell-file-module}` expansion
+
+=======
+## [4.0.5]
+- Configuration files (`.vscode/alloglot.json`) are now searched upwards from workspace root to filesystem root
+- Relative paths in configuration files are now correctly resolved relative to the config file's location
 
 ## [4.0.3]
 
